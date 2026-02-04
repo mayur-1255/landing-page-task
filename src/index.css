@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.clip-diagonal {
+  clip-path: polygon(0 40%, 100% 0%, 100% 100%, 0% 100%);
+}
+.clip-angle {
+  clip-path: polygon(0 60%, 100% 30%, 100% 100%, 0% 100%);
+}
+.clip-footer {
+  clip-path: polygon(0 40%, 100% 0%, 100% 100%, 0% 100%);
+}
